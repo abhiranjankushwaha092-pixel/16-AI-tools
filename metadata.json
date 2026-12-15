@@ -1,0 +1,6 @@
+{
+  "name": "AI TOOLS HUB",
+  "description": "Discover, evaluate, and organize curated AI tools and interactive utilities across writing, image generation, video, coding, productivity, education, business, and design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
